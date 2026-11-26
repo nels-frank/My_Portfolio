@@ -141,7 +141,7 @@ export default function Projects() {
       <section className="relative max-w-7xl overflow-hidden bg-white px-[13px] pb-2 md:px-[21px] lg:px-4">
         <div className="relative mx-auto max-w-7xl px-0 py-6 md:py-6 lg:px-10 lg:py-6">
           <div className="absolute -right-2 -top-50 h-200 w-200 rounded-full bg-purple-100 blur-3xl" />
-          <div className="absolute -bottom-40 -left-60 h-96 w-96 rounded-full bg-indigo-100 blur-3xl" />
+          <div className="absolute -bottom-70 -left-60 h-96 w-96 rounded-full bg-indigo-100 blur-3xl" />
         </div>
 
         <div className="relative mx-auto max-w-7xl px-2 py-4 md:px-2 md:py-4">

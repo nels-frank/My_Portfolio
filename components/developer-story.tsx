@@ -97,7 +97,8 @@ export default function DeveloperStory() {
                 <strong className="text-slate-900">
                   PHP and MySQL
                 </strong>
-                , including an undergraduate Sales Forecasting System that
+                , including an undergraduate Sales 
+                <p></p>Forecasting System that
                 used a linear regression model to forecast sales of Dangote
                 products.
               </p>
