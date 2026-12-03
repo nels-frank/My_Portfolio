@@ -71,7 +71,7 @@ export default function About() {
 // Main wrapper
 <main className="min-h-screen bg-slate-50">
 <section className="relative overflow-hidden rounded-2xl bg-slate-50 sm:rounded-3xl">
-  <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-12 md:px-8 md:py-8">
+  <div className="mx-auto max-w-7xl px-2 py-12 sm:px-6 sm:py-12 md:px-8 md:py-8">
       <div className="grid items-left gap-10 md:grid-cols-2">
 
         {/* Left - Introduction */}
@@ -81,7 +81,7 @@ export default function About() {
           transition={{ duration: 0.7 }}
           className="text-left md:text-left"
         >
-          <div className="mb-5 inline-flex items-left gap-2 rounded-full bg-purple-100 px-3 py-1 text-sm font-semibold text-purple-900">
+          <div className="mb-5 inline-flex items-left gap-2 rounded-full bg-purple-100 px-2 py-1 text-sm font-semibold text-purple-900">
             <Code2 className="h-4 w-4" />
             Full-Stack Software Developer
           </div>
@@ -92,7 +92,7 @@ export default function About() {
 
           <div className="mx-auto mt-2 h-1 w-16 rounded-full bg-purple-900 md:mx-0" />
 
-          <p className="mx-auto mt-3 max-w-2xl text-xl font-bold leading-7 text-gray-600 sm:text-xl sm:leading-8 md:mx-0">
+          <p className="mx-auto mt-3 max-w-4xl text-xl font-bold leading-7 text-gray-600 sm:text-xl sm:leading-8 md:mx-0">
             I build modern web applications and business systems that turn
             real-world problems into reliable, functional and user-friendly
             software solutions.
@@ -115,7 +115,7 @@ export default function About() {
             <div className="absolute -right-3 -top-3 h-full w-full rounded-3xl bg-purple-900 sm:-right-4 sm:-top-4" />
 
             {/* Picture container */}
-           <div className="relative h-110 w-80 overflow-hidden rounded-3xl border-4 border-white bg-purple-100 shadow-xl sm:h-90 sm:w-90">
+           <div className="relative h-100 w-70 overflow-hidden rounded-3xl border-4 border-white bg-purple-100 shadow-xl sm:h-90 sm:w-90">
               <Image
                 src="/images/Passport.jpeg"
                 alt="Adzua Terhemen Frank"
