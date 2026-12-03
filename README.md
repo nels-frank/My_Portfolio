@@ -14,7 +14,7 @@ https://frankadzua.vercel.app/
 
 ## 📸 Project Preview
 
-![Portfolio Landing Page](public/HeroSection.JPG)
+![Portfolio Landing Page](public/project-section.JPG)
 
 ---
 
@@ -41,7 +41,7 @@ https://frankadzua.vercel.app/
 
 ### Landing Page
 
-![Landing Page](public/project-section.JPG)
+![Landing Page](public/herosection.JPG)
 
 ### About Me
 
