@@ -53,10 +53,10 @@ export function ServicesPreview() {
   return (
     <section
       id="services"
-      className="space-y-8 px-[13px] py-12 md:px-[21px] md:py-14 lg:px-0 lg:py-16"
+      className="space-y-8 px-[13px] py-4 md:px-[21px] md:py-14 lg:px-0 lg:py-16"
     >
       {/* Heading */}
-      <div className="text-center">
+      <div className="text-left">
         <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-700 md:text-base lg:text-xl">
           What I Do
         </p>
@@ -65,7 +65,7 @@ export function ServicesPreview() {
           Services & Solutions
         </h2>
 
-        <p className="mx-auto mt-3 max-w-2xl text-base font-bold leading-7 text-slate-600 md:text-lg lg:text-xl">
+        <p className="mx-auto mt-3 max-w-2xl text-xl font-bold leading-7 text-slate-600 md:text-xl lg:text-xl">
           I build practical software solutions that help individuals,
           businesses, and organizations solve real-world problems with
           technology.
@@ -83,14 +83,14 @@ export function ServicesPreview() {
               className="group rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-purple-200 hover:shadow-lg md:p-6"
             >
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-50 text-purple-900 transition duration-300 group-hover:bg-purple-900 group-hover:text-white">
-                <Icon className="h-6 w-6" />
+                <Icon className="h-10 w-10" />
               </div>
 
-              <h3 className="mt-5 text-lg font-bold text-slate-900 md:text-xl">
+              <h3 className="mt-3 text-xl font-extrabold text-slate-900 md:text-xl">
                 {service.title}
               </h3>
 
-              <p className="mt-3 text-sm font-bold leading-7 text-slate-600 md:text-base">
+              <p className="mt-3 text-xl font-bold leading-7 text-slate-600 md:text-xl">
                 {service.description}
               </p>
             </div>

@@ -72,16 +72,16 @@ export default function About() {
 <main className="min-h-screen bg-slate-50">
 <section className="relative overflow-hidden rounded-2xl bg-slate-50 sm:rounded-3xl">
   <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-12 md:px-8 md:py-8">
-      <div className="grid items-center gap-10 md:grid-cols-2">
+      <div className="grid items-left gap-10 md:grid-cols-2">
 
         {/* Left - Introduction */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.7 }}
-          className="text-center md:text-left"
+          className="text-left md:text-left"
         >
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-purple-100 px-3 py-1 text-sm font-semibold text-purple-900">
+          <div className="mb-5 inline-flex items-left gap-2 rounded-full bg-purple-100 px-3 py-1 text-sm font-semibold text-purple-900">
             <Code2 className="h-4 w-4" />
             Full-Stack Software Developer
           </div>
@@ -92,7 +92,7 @@ export default function About() {
 
           <div className="mx-auto mt-2 h-1 w-16 rounded-full bg-purple-900 md:mx-0" />
 
-          <p className="mx-auto mt-3 max-w-2xl text-base font-bold leading-7 text-gray-600 sm:text-lg sm:leading-8 md:mx-0">
+          <p className="mx-auto mt-3 max-w-2xl text-xl font-bold leading-7 text-gray-600 sm:text-xl sm:leading-8 md:mx-0">
             I build modern web applications and business systems that turn
             real-world problems into reliable, functional and user-friendly
             software solutions.
@@ -115,7 +115,7 @@ export default function About() {
             <div className="absolute -right-3 -top-3 h-full w-full rounded-3xl bg-purple-900 sm:-right-4 sm:-top-4" />
 
             {/* Picture container */}
-           <div className="relative h-60 w-52 overflow-hidden rounded-3xl border-4 border-white bg-purple-100 shadow-xl sm:h-72 sm:w-64">
+           <div className="relative h-110 w-80 overflow-hidden rounded-3xl border-4 border-white bg-purple-100 shadow-xl sm:h-90 sm:w-90">
               <Image
                 src="/images/Passport.jpeg"
                 alt="Adzua Terhemen Frank"
@@ -140,7 +140,7 @@ export default function About() {
           ABOUT CONTENT
       ========================================================= */}
 <section className="rounded-3xl bg-slate-50">
-  <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 md:px-8 md:py-2">
+  <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-4 md:px-8 md:py-2">
 
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -158,7 +158,7 @@ export default function About() {
               </h2>
             </div>
 
-            <div className="space-y-6 text-base font-bold text-justify leading-6 text-slate-600 md:text-lg">
+            <div className="space-y-6 text-xl font-bold text-justify leading-6 text-slate-600 md:text-xl">
               <p>
                 I am a Full-Stack Software Developer with a background in
                 Statistics and Computer Science and practical experience
@@ -183,7 +183,7 @@ export default function About() {
               <div className="relative mt-10 overflow-hidden rounded-2xl border border-purple-100 bg-purple-50 p-2 md:p-2">
                 <div className="absolute left-0 top-0 h-full w-1 bg-purple-900" />
 
-                <p className="text-lg font-semibold leading-8 text-slate-800 md:text-xl">
+                <p className="text-xl font-semibold leading-8 text-slate-800 md:text-xl">
                   My work is driven by a simple goal:
                   <span className="text-purple-800">
                     {" "}
@@ -202,14 +202,14 @@ export default function About() {
           DEVELOPER JOURNEY
       ========================================================= */}
 <section className="overflow-hidden bg-slate-50">
-  <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 md:px-10 md:py-10">
+  <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-16 md:px-10 md:py-10">
 
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="mx-auto mb-4 max-w-2xl text-center"
+            className="mx-auto mb-4 max-w-2xl text-left"
           >
             <p className="mb-3 text-sm font-bold uppercase tracking-widest text-purple-700">
               My Evolution
@@ -219,7 +219,7 @@ export default function About() {
               Developer Journey
             </h2>
 
-            <p className="mt-2 text-lg font-bold text-slate-600">
+            <p className="mt-2 text-xl font-bold text-slate-600">
               From traditional application development to modern full-stack
               engineering.
             </p>
@@ -280,7 +280,7 @@ export default function About() {
                           </div>
                         </div>
 
-                        <p className="text-l font-bold leading-7 text-slate-600">
+                        <p className="text-xl font-bold leading-7 text-slate-600">
                           {item.description}
                         </p>
                       </div>
@@ -300,14 +300,14 @@ export default function About() {
  
 <section className="bg-white">
   <div className="mx-auto max-w-6xl px-3 py-12 sm:px-5 sm:py-16 md:px-8 md:py-10 lg:px-10">
-    <div className="grid gap-8 text-center md:grid-cols-2 md:items-center md:gap-12">
+    <div className="grid gap-8 text-left md:grid-cols-2 md:items-center md:gap-12">
       <motion.div
         initial={{ opacity: 0, x: -30 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p className="mb-3 text-xs font-bold uppercase tracking-widest text-purple-700 sm:text-sm">
+        <p className="mb-3 text-xl font-bold uppercase tracking-widest text-purple-700 sm:text-xl">
           What I Work With
         </p>
 
@@ -315,7 +315,7 @@ export default function About() {
           Modern Full-Stack Technologies
         </h2>
 
-        <p className="mt-4 text-base font-bold leading-7 text-slate-600 sm:text-lg sm:leading-8">
+        <p className="mt-4 text-xl font-bold leading-7 text-slate-600 sm:text-xl sm:leading-8">
           I work across the frontend, backend and database layers, connecting
           modern technologies to create complete software solutions.
         </p>
@@ -335,7 +335,7 @@ export default function About() {
           >
             <CheckCircle2 className="h-4 w-4 shrink-0 text-purple-700" />
 
-            <span className="min-w-0 break-words text-sm font-bold leading-5 text-slate-700 sm:text-base">
+            <span className="min-w-0 break-words text-xl font-bold leading-5 text-slate-700 sm:text-xl">
               {technology}
             </span>
           </div>
@@ -350,7 +350,7 @@ export default function About() {
       ========================================================= */}
  
 <section className="rounded-3xl bg-purple-900">
-  <div className="mx-auto max-w-5xl px-4 py-12 text-center sm:px-6 sm:py-16 md:px-10 md:py-4">
+  <div className="mx-auto max-w-5xl px-4 py-12 text-left sm:px-6 sm:py-16 md:px-10 md:py-4">
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -361,7 +361,7 @@ export default function About() {
               From ideas to working software.
             </h2>
 
-            <p className="mx-auto mt-2 max-w-2xl text-lg leading-8 text-purple-100">
+            <p className="mx-auto mt-2 max-w-6xl text-xl leading-8 text-purple-100">
               I am passionate about building technology that solves practical
               problems and creates meaningful value for users and businesses.
             </p>

@@ -11,15 +11,15 @@ export function MasterCv() {
     <Dialog>
       <DialogTrigger>
         <Button
-          variant="outline"
-          className="inline-flex min-w-0 items-center justify-center gap-2 rounded-md bg-white px-4 text-sm font-bold text-purple-900 shadow-md hover:bg-blue-50 md:text-base"
-        >
-          Download Master_CV
-          <Download className="h-5 w-5" />
-        </Button>
+        variant="outline"
+        className="inline-flex w-full min-w-0 items-center justify-center gap-2 rounded-md bg-white px-4 py-7 text-sm font-bold text-purple-900 shadow-md hover:bg-blue-50 sm:w-auto md:text-base"
+      >
+        Download Master_CV
+        <Download className="h-5 w-5" />
+      </Button>
       </DialogTrigger>
 
-      <DialogContent className="w-[calc(100%-26px)] max-w-4xl p-4 sm:w-[95vw] sm:p-6">
+  <DialogContent className="w-[calc(100%-26px)] max-w-4xl p-4 sm:w-[95vw] sm:p-6">
   <div className="h-[50vh] min-h-[320px] w-full overflow-auto rounded-md border border-slate-200">
     <iframe
       src="/documents/Adzua_Terhemen_Frank_Master_CV.pdf#page=1&view=FitH"
@@ -54,6 +54,6 @@ export function MasterCv() {
   </div>
 </DialogContent>
 </DialogContent>
-    </Dialog>
+</Dialog>
   )
 }

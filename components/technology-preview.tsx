@@ -91,13 +91,13 @@ export default function TechnologyPreview() {
     >
       <div className="container mx-auto max-w-6xl px-0 lg:px-6">
         {/* Section Header */}
-        <div className="mx-auto mb-8 max-w-2xl text-center md:mb-12">
+        <div className="mx-auto mb-8 max-w-2xl text-left md:mb-12">
 
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
             Technologies I Work With
           </h2>
 
-          <p className="mt-4 text-base font-bold leading-7 text-purple-900 md:text-lg lg:text-2xl">
+          <p className="mt-4 text-xl font-bold leading-7 text-purple-900 md:text-xl lg:text-2xl">
             A selection of technologies I use to build modern, scalable web
             applications and business systems.
           </p>
@@ -118,7 +118,7 @@ export default function TechnologyPreview() {
                 {technology.name}
                 </h3>
 
-              <p className="mt-1 text-xs font-bold text-purple-900 md:text-sm">
+              <p className="mt-1 text-base font-bold text-purple-900 md:text-base">
                 {technology.category}
               </p>
             </div>

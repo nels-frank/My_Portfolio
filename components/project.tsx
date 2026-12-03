@@ -14,6 +14,37 @@ import { FaGithub } from "react-icons/fa"
 const projects = [
   {
     number: "01",
+    title: "ASK GABI-Football Mentorship & Professional Platform",
+    year: "2026",
+    type: "Football Mentorship Platform",
+    image: "/images/projects/ask-gabi.JPG",
+    description:
+      "A professional football mentorship platform connecting aspiring African footballers with real-world experience, career guidance, and pathways to opportunities in European football.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Lucide React",
+      "Cloudflare Pages",
+    ],
+    features: [
+      "Football career mentorship",
+      "Player profile and journey",
+      "Professional career guidance",
+      "European football pathways",
+      "Media gallery",
+      "Responsive design",
+      "Interactive animations",
+      "Contact and engagement",
+    ],
+    liveUrl: "https://gabrielobekpa.com/",
+    githubUrl: "https://github.com/nels-frank/ask-gabi",
+    featured: true,
+  },
+  {
+    number: "02",
     title: "Modern School Management System",
     year: "2026",
     type: "Full-Stack Web Application",
@@ -46,11 +77,11 @@ const projects = [
     featured: true,
   },
   {
-    number: "02",
+    number: "03",
     title: "Emailing & Survey Platform",
     year: "2025–2026",
     type: "Full-Stack Web Platform",
-    image: "/images/projects/Dashboard.JPG",
+    image: "/images/projects/emailing.JPG",
     description:
       "A full-stack platform designed for emailing and survey-related operations, combining authentication, email delivery, data management and payment functionality.",
     stack: [
@@ -81,7 +112,7 @@ const projects = [
     featured: true,
   },
   {
-    number: "03",
+    number: "04",
     title: "School Management System",
     year: "2022",
     type: "Java Enterprise Application",
@@ -108,7 +139,7 @@ const projects = [
     featured: true,
   },
   {
-    number: "04",
+    number: "05",
     title: "Sales Forecasting System",
     year: "2021",
     type: "Data Analysis Application",
@@ -162,12 +193,12 @@ export default function Projects() {
               </span>
             </h1>
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               A selection of software projects demonstrating my experience
               building modern web applications, business systems,
               integrations and data-driven solutions.
             </p>
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
             My approach is building software that solves real problems, with 
             every project representing a step in my development journey—from 
             enterprise Java applications and data analysis to modern full-stack 
@@ -216,10 +247,10 @@ export default function Projects() {
             </div>
             {/* Title + Description directly under image */}
             <div className="px-4 pb-4 pt-4 md:px-6 md:pb-6">
-                <h2 className="text-center text-xl font-bold tracking-tight text-slate-900 md:text-2xl">
+                <h2 className="text-left text-xl font-bold tracking-tight text-slate-900 md:text-2xl">
                 {project.title}
                 </h2>
-                <p className="mt-2 text-center text-sm font-bold leading-7 text-slate-600 md:text-base">
+                <p className="mt-2 text-left text-xl font-bold leading-7 text-slate-600 md:text-xl">
                 {project.description}
                 </p>
             </div>
@@ -352,10 +383,10 @@ export default function Projects() {
             </div>
             {/* Title + Description directly under image */}
             <div className="px-4 pb-4 pt-4 md:px-6 md:pb-6">
-                <h2 className="text-center text-xl font-bold tracking-tight text-slate-900 md:text-2xl">
+                <h2 className="text-left text-xl font-bold tracking-tight text-slate-900 md:text-2xl">
                 {project.title}
                 </h2>
-                <p className="mt-2 text-center text-sm font-bold leading-7 text-slate-600 md:text-base">
+                <p className="mt-2 text-left text-xl font-bold leading-7 text-slate-600 md:text-xl">
                 {project.description}
                 </p>
             </div>

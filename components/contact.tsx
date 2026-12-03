@@ -13,10 +13,10 @@ import { FaGithub, FaLinkedin } from "react-icons/fa"
 const contactDetails = [
   {
     label: "Phone",
-    value: "+2347066652626",
-    secondValue: "+2348154800458",
-    thirdValue: "+2348127792748",
-    href: "tel:+2347066652626",
+    value: "+234 706 665 2626",
+    secondValue: "+234 815 480 0458",
+    thirdValue: "+234 812 779 2748",
+    href: "tel:+234 706 665 2626",
     icon: Phone,
   },
   {
@@ -27,8 +27,8 @@ const contactDetails = [
   },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/adzua-frank-523302324",
-    href: "https://www.linkedin.com/in/adzua-frank-523302324/",
+    value: "linkedin.com/in/terhemen-adzua-523302324/",
+    href: "https://www.linkedin.com/in/terhemen-adzua-523302324/",
     icon: FaLinkedin,
   },
   {
@@ -67,7 +67,7 @@ const contactDetails = [
             <br />
 
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8 md:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl font-bold leading-7 sm:text-xl sm:leading-8 md:text-2xl">
               Have a software project, business system or technology challenge
               in mind? Let&apos;s connect and discuss how technology can turn
               the idea into a practical solution.
@@ -97,7 +97,7 @@ const contactDetails = [
             </h1>
 
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8 md:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl font-bold leading-7 sm:text-xl sm:leading-8 md:text-2xl">
               Whether you have a project in mind, need help with a business
               system, or simply want to discuss a technology idea, I&apos;d be
               glad to hear from you.
@@ -137,18 +137,18 @@ const contactDetails = [
                       <p className="text-xm font-bold uppercase tracking-wider text-black">
                         {contact.label}
                       </p>
-                      <p className="mt-1 break-words text-sm font-bold text-purple-900 sm:text-base">
+                      <p className="mt-1 break-words text-xl font-bold text-purple-900 sm:text-xl">
                         {contact.value}
                       </p>
 
                       {contact.secondValue && (
-                        <p className="mt-1 break-all text-l font-bold text-purple-900">
+                        <p className="mt-1 break-all text-xl font-bold text-purple-900">
                           {contact.secondValue}
                         </p>
                       )}
 
                       {contact.thirdValue && (
-                        <p className="mt-1 break-all text-l font-bold text-purple-900">
+                        <p className="mt-1 break-all text-xl font-bold text-purple-900">
                           {contact.thirdValue}
                         </p>
                       )}
@@ -268,14 +268,14 @@ const contactDetails = [
 
       {/* Final CTA */}
       <section className="border-t border-slate-100 bg-slate-950">
-        <div className="mx-auto max-w-5xl px-[13px] py-12 text-center md:px-[21px] md:py-16 lg:px-10 lg:py-20">
+        <div className="mx-auto max-w-5xl px-[13px] py-12 text-left md:px-[21px] md:py-16 lg:px-10 lg:py-20">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-300">
+            <p className="text-m font-bold uppercase tracking-[0.2em] text-purple-300">
               Open To Opportunities
             </p>
 
@@ -283,7 +283,7 @@ const contactDetails = [
               Have an idea? Let&apos;s make it useful.
             </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-400">
+            <p className="mx-auto mt-5 max-w-6xl text-xl leading-7 text-white">
               I&apos;m interested in meaningful software projects, business
               systems, web applications, and opportunities to build technology
               that solves real problems.

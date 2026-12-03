@@ -25,7 +25,7 @@ const education = [
   {
     number: "02",
     type: "Professional Diploma",
-    title: "Diploma — Software Development",
+    title: "Diploma - Software Development",
     institution: "VS45 Technologies Limited",
     period: "July 2018 – July 2019",
     location: "Benue State, Nigeria",
@@ -36,7 +36,7 @@ const education = [
   {
     number: "03",
     type: "Professional Training",
-    title: "Full-Stack Web Development — Node with React",
+    title: "Full-Stack Web Development - Node with React",
     institution: "Udemy",
     period: "February 2025 – August 2025",
     location: "Online",
@@ -81,7 +81,7 @@ export default function Education() {
               Education & Learning
             </h1>
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               A combination of academic education, professional training, and
               continuous learning that shaped my journey into software
               development.
@@ -106,7 +106,7 @@ export default function Education() {
               Learning that shaped my career
             </h2>
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               From foundational education to specialized software development
               training, each stage has added a new layer to my technical
               perspective.
@@ -164,7 +164,7 @@ export default function Education() {
                       </div>
                       {/* Description */}
                       <div className="mt-4 rounded-2xl bg-slate-50 p-4 md:p-5">
-                        <p className="max-w-3xl text-base text-justify font-bold leading-7 text-slate-600">
+                        <p className="max-w-3xl text-xl text-left font-bold leading-7 text-slate-600">
                           {item.description}
                         </p>
                       </div>
@@ -183,20 +183,20 @@ export default function Education() {
       </section>
       {/* Closing */}
       <section className="mx-auto max-w-7xl px-[13px] py-12 md:px-[21px] md:py-4">
-        <div className="mx-auto max-w-5xl px-[13px] py-12 text-center md:px-[21px] md:py-8">
+        <div className="mx-auto max-w-5xl px-[13px] py-12 text-left md:px-[21px] md:py-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <p className="text-1xl font-bold uppercase tracking-[0.2em] text-purple-900">
+            <p className="text-xl font-bold uppercase tracking-[0.2em] text-purple-900">
               Continuous Learning
             </p>
            <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
               Learning never stops.
             </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-1xl font-bold leading-7 text-slate-600">
+            <p className="mx-auto mt-3 max-w-6xl text-xl font-bold leading-7 text-slate-600">
               My education provides the foundation, while continuous practice
               and real-world projects continue to shape me as a software
               developer.

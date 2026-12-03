@@ -27,7 +27,7 @@ export default function FinalCTA() {
             </h2>
 
             {/* Description */}
-            <p className="mx-auto mt-5 max-w-2xl text-base font-bold leading-7 text-blue-100 md:text-lg md:leading-8 lg:text-xl">
+            <p className="mx-auto mt-5 max-w-2xl text-xl text-left font-bold leading-7 text-blue-100 md:text-xl md:leading-8 lg:text-xl">
               Have a project, business system, or web application in mind?
               I&apos;m available to discuss your ideas and turn them into
               practical, reliable software.

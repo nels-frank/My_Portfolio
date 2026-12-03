@@ -104,7 +104,7 @@ export default function Services() {
               Building solutions that work
             </h1>
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               I develop practical software solutions that connect technology,
               business processes, and real-world needs — from modern web
               applications to complete business systems.
@@ -161,7 +161,7 @@ export default function Services() {
                 <h3 className="relative mt-6 text-xl font-bold tracking-tight text-slate-950 md:mt-7 md:text-2xl">
                   {service.title}
                 </h3>
-                <p className="mt-3 text-sm font-bold leading-7 text-slate-600 md:text-base">
+                <p className="mt-3 text-xl font-bold leading-7 text-slate-600 md:text-xl">
                   {service.description}
                 </p>
                 <div className="mt-6 flex items-center gap-2 text-sm font-bold text-purple-900">
@@ -215,7 +215,7 @@ export default function Services() {
               <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
                 Commendation for Website Design Training
               </h2>
-              <p className="mt-5 text-base leading-7 text-slate-600 md:mt-6 md:text-lg md:leading-8 lg:text-2xl">
+              <p className="mt-5 text-xl leading-7 text-slate-600 md:mt-6 md:text-xl md:leading-8 lg:text-2xl">
                 Received a commendation from the{" "}
                 <span className="font-semibold text-slate-900">
                   Deputy Chairman, Nassarawa Eggon Local Government Area,
@@ -225,7 +225,7 @@ export default function Services() {
               </p>
               <div className="mt-6 flex items-start gap-3 rounded-2xl border border-purple-100 bg-white p-4 shadow-sm md:mt-7 md:p-5">
                 <CheckCircle2 className="mt-0.5 h-11 w-7 shrink-0 text-purple-900" />
-                <p className="text-sm font-bold leading-7 text-black md:text-base">
+                <p className="text-xl font-bold leading-7 text-black md:text-xl">
                   Recognition for sharing practical web development knowledge
                   and contributing to technology-focused training.
                 </p>
@@ -242,15 +242,15 @@ export default function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="mx-auto max-w-3xl text-center"
+          className="mx-auto max-w-3xl text-left"
         >
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-900 md:text-sm">
+          <p className="text-m font-bold uppercase tracking-[0.2em] text-purple-900 md:text-m">
             Professional Interests
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
             Areas I enjoy building in
           </h2>
-          <p className="mt-4 text-base leading-7 text-slate-600 md:text-lg lg:text-2xl">
+          <p className="mt-4 text-xl leading-7 text-slate-600 md:text-xl lg:text-2xl">
             My interests span the full software development lifecycle, with a
             particular focus on building reliable applications and practical
             digital systems.
@@ -268,7 +268,7 @@ export default function Services() {
                 duration: 0.35,
                 delay: index * 0.04,
               }}
-              className="group flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-sm transition-all duration-300 hover:border-purple-200 hover:bg-purple-50 hover:text-purple-900 hover:shadow-md md:px-5 md:text-sm"
+              className="group flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xl font-semibold text-slate-700 shadow-sm transition-all duration-300 hover:border-purple-200 hover:bg-purple-50 hover:text-purple-900 hover:shadow-md md:px-5 md:text-xl"
             >
               <span className="h-2 w-2 rounded-full bg-purple-900 transition-transform group-hover:scale-125" />
               {interest}
@@ -279,20 +279,20 @@ export default function Services() {
       </section>
       {/* Closing */}
       <section className="border-t border-slate-100 bg-slate-950">
-        <div className="mx-auto max-w-5xl px-[13px] py-12 text-center md:px-[21px] md:py-16 lg:px-10 lg:py-20">
+        <div className="mx-auto max-w-5xl px-[13px] py-12 text-left md:px-[21px] md:py-16 lg:px-10 lg:py-20">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-300 md:text-sm">
+            <p className="text-m font-bold uppercase tracking-[0.2em] text-purple-300 md:text-m">
               Let&apos;s Build
             </p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-white md:text-4xl">
               Turning ideas into working software.
             </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-slate-400 md:text-lg lg:text-2xl">
+            <p className="mx-auto mt-3 max-w-6xl text-xl leading-7 text-white md:text-xl lg:text-2xl">
               I combine technical skills, problem-solving, and practical
               experience to create software that serves a purpose and delivers
               value.

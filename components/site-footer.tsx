@@ -44,7 +44,7 @@ export default function SiteFooter() {
 
         {/* LinkedIn */}
         <a
-            href="https://www.linkedin.com/in/adzua-frank-523302324/"
+            href="https://www.linkedin.com/in/terhemen-adzua-523302324/"
             target="_blank"
             rel="noopener noreferrer"
             className="group rounded-xl border border-white/15 bg-white/10 p-4 shadow-lg backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:bg-white/20 md:p-4"

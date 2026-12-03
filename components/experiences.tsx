@@ -95,7 +95,7 @@ export default function Experiences() {
             </h1>
 
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               A journey through technology, software development, ICT
               operations, and data management — building experience by
               solving real-world problems.
@@ -125,7 +125,7 @@ export default function Experiences() {
             </h2>
 
             <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-            <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+            <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-xl md:leading-8 lg:text-2xl">
               Each role has contributed to my growth across technology,
               software development, systems support, and data-driven work.
             </p>
@@ -197,7 +197,7 @@ export default function Experiences() {
 
                       {/* Summary */}
                       <div className="mt-4 rounded-2xl bg-slate-50 p-4 md:p-5">
-                        <p className="text-sm font-bold leading-7 text-slate-600 md:text-base">
+                        <p className="text-xl font-bold leading-7 text-slate-600 md:text-xl">
                           {experience.summary}
                         </p>
                       </div>
@@ -219,7 +219,7 @@ export default function Experiences() {
                             {experience.responsibilities.map((item) => (
                               <div
                                 key={item}
-                                className="flex items-start gap-3 text-sm font-bold leading-6 text-slate-600 md:text-base"
+                                className="flex items-start gap-3 text-xl font-bold leading-6 text-slate-600 md:text-xl"
                               >
                                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-purple-900" />
                                 <span>{item}</span>
@@ -238,7 +238,7 @@ export default function Experiences() {
                             {experience.skills.map((skill) => (
                               <span
                                 key={skill}
-                                className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 transition-colors hover:border-purple-200 hover:bg-purple-50 hover:text-purple-900"
+                                className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-l font-bold text-slate-700 transition-colors hover:border-purple-200 hover:bg-purple-50 hover:text-purple-900"
                               >
                                 {skill}
                               </span>
@@ -257,22 +257,22 @@ export default function Experiences() {
 
       {/* Closing statement */}
       <section className="border-t border-slate-100 bg-slate-50">
-        <div className="mx-auto max-w-5xl px-[13px] py-12 text-center md:px-[21px] md:py-6 lg:px-6 lg:py-16">
+        <div className="mx-auto max-w-5xl px-[13px] py-12 text-left md:px-[21px] md:py-6 lg:px-6 lg:py-16">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-900 md:text-sm">
+            <p className="text-m font-bold uppercase tracking-[0.2em] text-purple-900 md:text-l">
               Moving Forward
             </p>
 
-            <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
+            <h2 className="mt-4 text-2xl font-bold tracking-tight text-slate-950 md:text-2xl">
               Experience becomes valuable when it creates impact.
             </h2>
 
-           <p className="mx-auto mt-3 max-w-2xl text-sm font-bold leading-7 text-slate-600 md:text-base">
+           <p className="mx-auto mt-3 max-w-6xl text-xl font-bold leading-7 text-slate-600 md:text-xl">
               I continue to grow by combining my experience in ICT, software
               development, databases, and business systems to build practical
               technology solutions.

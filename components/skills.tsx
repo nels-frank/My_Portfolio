@@ -161,7 +161,7 @@ export default function Skills() {
               </h1>
 
               <div className="mt-2 h-1.5 w-20 rounded-full bg-purple-900" />
-               <p className="mt-2 max-w-3xl text-base leading-7 text-justify md:text-lg md:leading-8 lg:text-2xl">
+               <p className="mt-2 max-w-3xl text-xl leading-7 text-justify md:text-2xl md:leading-8 lg:text-2xl">
                 A practical full-stack toolkit for designing, developing,
                 integrating and deploying modern web applications and
                 business systems.
@@ -181,7 +181,7 @@ export default function Skills() {
                 <h2 className="text-xl font-bold md:text-2xl">
                   Full-Stack Development
                 </h2>
-                <p className="mt-3 text-sm font-bold leading-6 text-purple-100 md:text-base">
+                <p className="mt-3 text-xl font-bold leading-6 text-purple-100 md:text-xl">
                   From frontend interfaces to backend services, databases,
                   authentication, integrations and deployment.
                 </p>
@@ -261,7 +261,7 @@ export default function Skills() {
                   <ArrowUpRight className="h-5 w-5 text-slate-300 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-purple-900" />
                 </div>
                 {/* Description */}
-                <p className="mt-5 min-h-0 text-sm font-bold leading-6 text-slate-500 md:min-h-[48px] md:text-base">
+                <p className="mt-5 min-h-0 text-xl font-bold leading-6 text-slate-500 md:min-h-[48px] md:text-xl">
                   {category.description}
                 </p>
                 {/* Technologies */}
@@ -288,16 +288,16 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-2xl bg-purple-800 px-4 py-8 text-center font-bold text-white md:px-4 md:py-4 lg:px-12"
+          className="relative overflow-hidden rounded-2xl bg-purple-800 px-4 py-8 text-left font-bold text-white md:px-4 md:py-4 lg:px-12"
         >
           <div className="relative">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-200">
+            <p className="text-xl font-semibold uppercase tracking-[0.2em] text-purple-200">
               Building with purpose
             </p>
             <h2 className="mt-3 text-xl font-bold md:text-3xl">
               From ideas to working software
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-purple-100 md:text-base">
+            <p className="mx-auto mt-4 max-w-2xl text-xl leading-7 text-purple-100 md:text-xl">
               I combine modern web technologies with practical software
               engineering principles to create applications that solve
               real-world problems.

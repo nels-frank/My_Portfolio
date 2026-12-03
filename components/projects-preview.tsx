@@ -6,8 +6,29 @@ import Image from "next/image";
 import { FaGithub } from "react-icons/fa";
 
 const projects = [
-  {
+   {
     number: "01",
+    title: "ASK GABI - Football Mentorship & Professional Platform",
+    description:
+      "A professional football mentorship platform connecting aspiring African footballers with real-world experience, career guidance, and pathways to opportunities in European football.",
+    image: "/images/projects/ask-gabi.JPG",
+    imageAlt: "Ask-Gabi-Football Mentorship",
+    year: "2026",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Lucide React",
+      "Cloudflare Pages",
+    ],
+    link: "https://gabrielobekpa.com/",
+    linkText: "Go Live",
+    featured: true,
+  },
+  {
+    number: "02",
     title: "Modern School Management System",
     description:
       "A modern full-stack school management platform designed to manage school operations, users, students, academic records and administrative workflows.",
@@ -20,17 +41,19 @@ const projects = [
       "Node.js",
       "Prisma",
       "PostgreSQL",
+      "vercel",
+      "Reailway",
     ],
     link: "https://school-dashboard-kappa-three.vercel.app/",
     linkText: "Go Live",
     featured: true,
   },
   {
-    number: "02",
+    number: "03",
     title: "Emailing & Survey Platform",
     description:
       "A web platform for creating and managing email campaigns and surveys, with authentication, credits, payment processing and email delivery integrations.",
-    image: "/images/projects/Dashboard.JPG",
+    image: "/images/projects/emailing.JPG",
     imageAlt: "Emailing and Survey Platform Dashboard",
     year: "2025–2026",
     technologies: [
@@ -39,13 +62,14 @@ const projects = [
       "Express",
       "MongoDB",
       "Stripe",
+      "Render",
     ],
-    link: "https://emailing-mz0f.onrender.com/",
+    link: "https://emailing-kguj.onrender.com/",
     linkText: "Go Live",
     featured: true,
   },
   {
-    number: "03",
+    number: "04",
     title: "Java EE School Management System",
     description:
       "An enterprise-style school management application built with Java EE, JSF and MySQL for managing students, staff, fees and academic results.",
@@ -58,7 +82,7 @@ const projects = [
     featured: false,
   },
   {
-    number: "04",
+    number: "05",
     title: "Linear Regression Sales Forecast",
     description:
       "A data-driven sales forecasting system developed with PHP and MySQL to analyze sales information and forecast future monthly sales.",
@@ -86,7 +110,7 @@ export default function ProjectsPreview() {
             Projects I&apos;ve Built
           </h2>
 
-          <p className="mt-3 max-w-2xl text-base font-bold leading-7 text-slate-600 md:text-lg lg:text-xl">
+          <p className="mt-3 max-w-2xl text-xl text-justify font-bold leading-7 text-slate-600 md:text-xl lg:text-xl">
             A selection of software projects that reflect my journey from
             enterprise Java applications and data analysis to modern
             full-stack web platforms.
@@ -145,7 +169,7 @@ export default function ProjectsPreview() {
                   </h3>
                 </div>
 
-                <p className="mt-3 text-sm font-bold leading-7 text-justify text-slate-600 md:text-base lg:text-lg">
+                <p className="mt-3 text-xl font-bold leading-7 text-left text-slate-600 md:text-xl lg:text-xl">
                   {project.description}
                 </p>
 
@@ -228,7 +252,7 @@ export default function ProjectsPreview() {
                   {project.title}
                 </h3>
 
-                <p className="mt-3 text-sm font-bold leading-7 text-justify text-slate-600 md:text-base lg:text-lg">
+                <p className="mt-3 text-xl font-bold leading-7 text-left text-slate-600 md:text-xl lg:text-xl">
                   {project.description}
                 </p>
 
@@ -261,13 +285,13 @@ export default function ProjectsPreview() {
       </div>
 
       {/* Bottom message */}
-      <div className="rounded-2xl border border-purple-100 bg-purple-50 px-4 py-6 text-center md:px-6 md:py-8">
-        <p className="text-lg font-bold leading-7 text-purple-950 md:text-xl lg:text-2xl">
+      <div className="rounded-2xl border border-purple-100 bg-purple-50 px-4 py-6 text-left md:px-6 md:py-8">
+        <p className="text-lg font-bold leading-7 text-purple-950 md:text-xl lg:text-xl">
           From data analysis to enterprise Java applications and modern
           full-stack platforms.
         </p>
 
-        <p className="mx-auto mt-2 max-w-2xl text-sm font-bold leading-6 text-purple-800 md:text-base lg:text-xl">
+        <p className="text-lg font-bold leading-7 text-purple-950 md:text-xl lg:text-xl">
           Each project represents a step in my development journey and a
           practical approach to solving real-world problems with software.
         </p>
